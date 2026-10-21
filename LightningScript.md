@@ -114,7 +114,7 @@ stats {
   `walk_sound` otherwise. Both are loops.
 
 All of these are editable from the AngelEd Property Window — see
-[Editor Usage](Editor-Usage).
+[Editor-Usage.md](Editor-Usage).
 
 ### Action Blocks
 

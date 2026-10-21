@@ -15,8 +15,8 @@
 
 ### Other pages
 
-- [Editor Architecture Refactor](Editor-Architecture-Refactor)
-- [Editor PropertyPanel Refactor](Editor-PropertyPanel-Refactor)
-- [Game Hierarchy](Game-Hierarchy)
-- [Lighting Plan](Lighting-Plan)
-- [Menu System](Menu-System)
+- [AngelEd Architecture Refactor — Core / Subsystems / UI / Resources + EditorEventBus](Editor-Architecture-Refactor)
+- [Editor Property Panel Consolidation](Editor-PropertyPanel-Refactor)
+- [Angels95 — World/Game Hierarchy & Engine↔Game Separation](Game-Hierarchy)
+- [Lighting Plan — dynamic shadows and "Compiling Lighting"](Lighting-Plan)
+- [Menu & Title System](Menu-System)
