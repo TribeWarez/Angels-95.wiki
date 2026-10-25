@@ -1,3 +1,3 @@
-Angels95 - AngelTech Engine | [repository](https://github.com/TribeWarez/Angels-95) | 265b41e
+Angels95 - AngelTech Engine | [repository](https://github.com/TribeWarez/Angels-95) | 3ecefc5
 
 Built on [raylib](https://www.raylib.com/) 5.5.
