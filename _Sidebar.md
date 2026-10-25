@@ -7,6 +7,7 @@
 - [Editor Usage](Editor-Usage)
 - [LightningScript](LightningScript)
 - [World Format (OZONE)](World-Format-OZONE)
+- [World Design Pass](World-Design-Pass)
 - [Building](Building)
 - [Engine Roadmap](Engine-Roadmap)
 - [Master Server](Master-Server)
