@@ -21,3 +21,4 @@
 - [Angels95 — World/Game Hierarchy & Engine↔Game Separation](Game-Hierarchy)
 - [Lighting Plan — dynamic shadows and "Compiling Lighting"](Lighting-Plan)
 - [Menu & Title System](Menu-System)
+- [Performance profiling and benchmarking](Performance-Profiling)
