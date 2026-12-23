@@ -9,16 +9,22 @@
 - [World Format (OZONE)](World-Format-OZONE)
 - [World Design Pass](World-Design-Pass)
 - [Building](Building)
+- [Launcher](Launcher)
+- [VS Code extension](VSCode-Extension)
 - [Engine Roadmap](Engine-Roadmap)
 - [Master Server](Master-Server)
 - [Aethelgard Ruins changes](Aethelgard-Ruins-Changes)
+- [Deathmatch maps](Deathmatch-Maps)
+- [Baked lightmaps](Lightmaps)
 - [Outdoor maps](Outdoor-Maps-Changes)
 
 ### Other pages
 
+- [Data defs: what the editor can change without C++](Data-Defs)
 - [AngelEd Architecture Refactor — Core / Subsystems / UI / Resources + EditorEventBus](Editor-Architecture-Refactor)
 - [Editor Property Panel Consolidation](Editor-PropertyPanel-Refactor)
 - [Angels95 — World/Game Hierarchy & Engine↔Game Separation](Game-Hierarchy)
 - [Lighting Plan — dynamic shadows and "Compiling Lighting"](Lighting-Plan)
 - [Menu & Title System](Menu-System)
+- [NPCs, dialogue, quests and trade](NPC-Quests)
 - [Performance profiling and benchmarking](Performance-Profiling)
